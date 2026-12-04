@@ -6,6 +6,9 @@
 
 ### Changed
 
+- Updated engine to v7.2.0
+  - Added support for Finnish
+
 ### Fixed
 
 ### Removed
