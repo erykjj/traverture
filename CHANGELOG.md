@@ -6,14 +6,17 @@
 
 ### Changed
 
-- Updated engine to v7.2.0
-  - Added support for Finnish
-
 ### Fixed
 
 ### Removed
 
 ____
+## [8.2.0] - 2026-12-04
+### Changed
+
+- Updated engine to v7.2.0
+  - Added support for Finnish
+
 ## [8.1.0] - 2026-11-21
 ### Changed
 
@@ -283,6 +286,7 @@ ____
 - Initial Obidian Community release
 
 ____
+[8.2.0]:https://github.com/erykjj/traverture/releases/tag/8.2.0
 [8.1.0]:https://github.com/erykjj/traverture/releases/tag/8.1.0
 [8.0.0]:https://github.com/erykjj/traverture/releases/tag/8.0.0
 [7.3.0]:https://github.com/erykjj/traverture/releases/tag/7.3.0
