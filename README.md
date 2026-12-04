@@ -33,7 +33,7 @@ See [the security and privacy notes](https://github.com/erykjj/traverture?tab=se
   - `"verse" (Reference)` – plain text without verse numbers
 - **Reformat references** – Convert references between Full (e.g., "1 Corinthians"), Standard (e.g., "1 Cor."), and Official (e.g., "1Co") name formats; works on selections or entire documents
 - **Multi-language support** – Parse references in any supported language, and display or fetch verse text in a different language
-  - Supported languages: ASL, Cebuano, Danish, Dutch, English, Estonian, French, German, Haitian Creole, Hungarian, Italian, Japanese, Korean, Mandarin Chinese (simplified), Norwegian, Polish, Portuguese, Romanian, Russian, Spanish, Swedish, Tagalog, Ukrainian
+  - Supported languages: ASL, Cebuano, Danish, Dutch, English, Estonian, Finnish, French, German, Haitian Creole, Hungarian, Italian, Japanese, Korean, Mandarin Chinese (simplified), Norwegian, Polish, Portuguese, Romanian, Russian, Spanish, Swedish, Tagalog, Ukrainian
     - ASL (American Sign Language) is available as an output language only; links open directly to the video segment for the verse range
 - **Per-note language override** – Set a `language` property in a note's frontmatter to override the source language for that note alone (e.g. `language: de`); accepts the language code, symbol, vernacular name, or English name
 - **Desktop and mobile support**
